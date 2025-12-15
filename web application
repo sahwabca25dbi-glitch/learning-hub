@@ -36,11 +36,11 @@
 
   <script>
     function buyWatch() {
-      let price = 9999
-      let quantity = "1"
+      let price = 9999;
+      let quantity = 1;
 
-      let total = price * quantity
-      alert("Total price is ₹" total)
+      let total = price * quantity;
+      alert("Total price is ₹" + total);
     }
   </script>
 
