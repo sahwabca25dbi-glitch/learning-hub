@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Modern Watch Store</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #111, #333);
+      color: white;
+      text-align: center;
+    }
+    .card {
+      background: #222;
+      padding: 20px;
+      width: 300px;
+      margin: 80px auto;
+      border-radius: 12px;
+    }
+    button {
+      padding: 10px 20px;
+      background: gold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h2>Luxury Watch</h2>
+    <p>Price: ₹9,999</p>
+    <button onclick="buyWatch()">Buy Now</button>
+  </div>
+
+  <script>
+    function buyWatch() {
+      let price = 9999
+      let quantity = "1"
+
+      let total = price * quantity
+      alert("Total price is ₹" total)
+    }
+  </script>
+
+</body>
+</html>
